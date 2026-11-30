@@ -174,9 +174,8 @@ const LEAF = `<svg viewBox="0 0 100 100"><path d="M50 95 C20 70 10 40 30 10 C55 
 
 export const SH_BODY = `
 <nav>
-  <a href="/" class="nav-logo">Ż<span class="dot">anatte</span></a>
+  <span class="nav-logo">Ż<span class="dot">anatte</span></span>
   <div class="nav-right">
-    <a href="/" class="nav-back">← Inicio</a>
     <a href="${WA_LINK}" class="nav-cta" target="_blank" rel="noopener">Quiero ir</a>
   </div>
 </nav>
@@ -368,11 +367,9 @@ export const SH_BODY = `
 </section>
 
 <footer>
-  <a href="/" class="footer-brand">Żanatte</a>
+  <span class="footer-brand">Żanatte</span>
   <span class="footer-copy">© 2026 Zanatte · Bogotá, Colombia</span>
   <div class="footer-links">
-    <a href="/">Inicio</a>
-    <a href="/#terapias">Terapias</a>
     <a href="https://www.instagram.com/zanatte.co" target="_blank" rel="noopener">Instagram</a>
   </div>
 </footer>
