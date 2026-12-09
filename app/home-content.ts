@@ -32,6 +32,11 @@ export const HOME_CSS = `
   .nav-social a:hover { color: var(--green-light); }
   .nav-cta { background: var(--green); color: white; padding: 10px 24px; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; text-decoration: none; border-radius: 2px; transition: background 0.3s; }
   .nav-cta:hover { background: #1B5E20; }
+  .nav-links a { white-space: nowrap; }
+  @media (max-width: 1200px) { .nav-links { gap: 20px; } .nav-links a { letter-spacing: 1.4px; } nav { padding-left: 32px; padding-right: 32px; } .nav-right { gap: 14px; } }
+  .nav-links a.nav-sala { color: var(--gold-light); } nav.scrolled .nav-links a.nav-sala { color: var(--gold); }
+  .nav-sala-m { display: none; font-size: 10.5px; letter-spacing: 1.5px; text-transform: uppercase; text-decoration: none; color: var(--gold-light); border: 1px solid rgba(232,213,168,.5); padding: 8px 12px; border-radius: 2px; white-space: nowrap; }
+  nav.scrolled .nav-sala-m { color: var(--earth); border-color: var(--sand); }
 
   /* HERO */
   .hero { min-height: 100vh; background: linear-gradient(160deg, #1a2e1a 0%, #2C2018 50%, #1A1410 100%); display: flex; align-items: center; justify-content: center; text-align: center; position: relative; overflow: hidden; padding: 120px 40px 80px; }
@@ -226,7 +231,7 @@ export const HOME_CSS = `
   .fade-in.visible { opacity: 1; transform: translateY(0); }
 
   @media (max-width: 900px) {
-    nav { padding: 16px 24px; } nav.scrolled { padding: 12px 24px; } .nav-links { display: none; }
+    nav { padding: 16px 24px; } nav.scrolled { padding: 12px 24px; } .nav-links { display: none; } .nav-sala-m { display: inline-block; }
     section { padding: 80px 24px; }
     .problemas-grid, .terapias-grid, .pilares-grid, .testimonios-grid { grid-template-columns: 1fr 1fr; }
     .filosofia-grid, .terapias-header, .ruah-inner, .fundador-grid, .ubicacion-inner { grid-template-columns: 1fr; gap: 48px; }
@@ -239,6 +244,8 @@ export const HOME_CSS = `
     .cta-section { padding: 80px 24px; }
   }
   @media (max-width: 600px) {
+    .nav-social { display: none; } .nav-right { gap: 10px; } .nav-cta { padding: 9px 14px; }
+    .footer-links { flex-wrap: wrap; justify-content: center; gap: 14px 24px; } .footer-copy { line-height: 1.6; }
     .problemas-grid, .terapias-grid, .pilares-grid, .testimonios-grid, .steps { grid-template-columns: 1fr; }
   }
 `;
@@ -252,6 +259,7 @@ export const HOME_BODY = `
     <li><a href="#terapias">Terapias</a></li>
     <li><a href="#ivan">Iván</a></li>
     <li><a href="#ubicacion">Contacto</a></li>
+    <li><a href="/sala-virtual" class="nav-sala">Sala Virtual</a></li>
   </ul>
   <div class="nav-right">
     <div class="nav-social">
@@ -265,6 +273,7 @@ export const HOME_BODY = `
         <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
       </a>
     </div>
+    <a href="/sala-virtual" class="nav-sala-m">Sala Virtual</a>
     <a href="https://wa.me/573144114302" class="nav-cta" target="_blank">Agendar</a>
   </div>
 </nav>
@@ -536,6 +545,7 @@ export const HOME_BODY = `
     <a href="#ruah">RUAH</a>
     <a href="#terapias">Terapias</a>
     <a href="#filosofia">Filosofía</a>
+    <a href="/sala-virtual">Sala Virtual</a>
     <a href="https://www.ivanruizholistico.com" target="_blank">Iván</a>
   </div>
 </footer>
