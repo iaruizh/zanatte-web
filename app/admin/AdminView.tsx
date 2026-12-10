@@ -80,7 +80,8 @@ export default function AdminView({ reservas }: { reservas: ReservaAdmin[] }) {
         {reservas.length} reservas totales ·{' '}
         <button onClick={() => window.location.reload()} style={{ border: 'none', background: 'none', color: '#2E7D32', cursor: 'pointer', textDecoration: 'underline' }}>
           Actualizar
-        </button>
+        </button>{' '}
+        · <a href="/admin/cartografia" style={{ color: '#2E7D32' }}>Cartografía (puntos del mapa)</a>
       </p>
 
       <div style={{ display: 'flex', gap: 16, marginBottom: 24, flexWrap: 'wrap' }}>
